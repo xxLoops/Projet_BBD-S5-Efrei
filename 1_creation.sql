@@ -1,4 +1,4 @@
-CREATE DATABASE IF NOT EXISTS projet_poke_durand_guichard;
+CREATE DATABASE IF NOT EXISTS Pokemon;
 USE projet_poke_durand_guichard;
 
 CREATE TABLE Type(
