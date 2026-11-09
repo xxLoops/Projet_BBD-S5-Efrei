@@ -1,4 +1,4 @@
-projet_poke_durand_guichard;
+Pokemon;
 
 -- Contraintes Type
 ALTER TABLE Type
