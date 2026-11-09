@@ -1,4 +1,4 @@
-USE projet_poke_durand_guichard;
+USE Pokemon;
 
 -- PARTIE 1 : PROJECTIONS, SÉLECTIONS, TRIS ET OPÉRATEURS (IN, BETWEEN, MASQUES)
 
