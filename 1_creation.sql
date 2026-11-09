@@ -1,5 +1,5 @@
 CREATE DATABASE IF NOT EXISTS Pokemon;
-USE projet_poke_durand_guichard;
+USE Pokemon;
 
 CREATE TABLE Type(
    t_id INT,
