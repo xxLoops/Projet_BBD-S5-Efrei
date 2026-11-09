@@ -1,4 +1,4 @@
-USE projet_poke_durand_guichard;
+USE Pokemon;
 
 INSERT INTO Type VALUES
 (1,'Normal'),
